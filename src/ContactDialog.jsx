@@ -74,8 +74,9 @@ export function ContactDialog({ dialog }) {
       <form id="inquiry-form" onSubmit={createDraft}>
         <label htmlFor="topic">What needs testing?</label>
         <select id="topic" name="topic" onChange={clearDraft}>
-          <option>Web application</option>
+          <option>Application testing</option>
           <option>API</option>
+          <option>Source code review</option>
           <option>Remediation retest</option>
           <option>Something else</option>
         </select>
