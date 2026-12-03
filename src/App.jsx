@@ -13,9 +13,7 @@ export function App() {
       <a className="skip" href="#main">Skip to content</a>
       <header className="masthead wrap">
         <a className="brand" href="#top"><img className="mark" src={logo} alt="" width="24" height="24" />Helium Labs</a>
-        <nav aria-label="Main navigation">
-          <a className="text-link" href="#services">Services</a>
-        </nav>
+
       </header>
 
       <main id="main">
@@ -38,34 +36,44 @@ export function App() {
           </div>
           <ul className="research-logos">
             <li>
-              <img className="cleverpush-mark" src={cleverPushLogo} alt="CleverPush" width="1000" height="217" />
+              <a href="./findings/#cleverpush">
+                <img className="cleverpush-mark" src={cleverPushLogo} alt="CleverPush" width="1000" height="217" />
+              </a>
             </li>
             <li>
-              <img className="rockstar-mark" src={rockstarLogo} alt="Rockstar Games (Cfx.re)" width="180" height="180" />
+              <a href="./findings/#cfx-re">
+                <img className="rockstar-mark" src={rockstarLogo} alt="Rockstar Games" width="180" height="180" />
+              </a>
             </li>
           </ul>
         </section>
 
         <section className="services" id="services" aria-labelledby="services-title">
-          <div className="wrap">
+          <div className="services-layout wrap">
             <h2 id="services-title">What we test</h2>
-            <div className="service-grid">
-              <article>
-                <h3>Application security testing</h3>
-                <p>Test applications and their backends for weaknesses in sign-in, permissions, session handling, and sensitive data protection.</p>
-              </article>
-              <article>
-                <h3>API security testing</h3>
-                <p>Assess who can call your endpoints, what data they can access, and how the API enforces those limits.</p>
-              </article>
-              <article>
-                <h3>Source code review</h3>
-                <p>Review source code for weak access controls, unsafe data handling, and flaws in security-sensitive logic. Findings point engineers to the affected code and recommend fixes.</p>
-              </article>
-              <article>
-                <h3>Remediation retests</h3>
-                <p>Verify that your changes address the original findings and document what still needs attention.</p>
-              </article>
+            <div>
+              <div className="service-list">
+                <article>
+                  <h3>Applications</h3>
+                  <p>Check sign-in, user roles, session handling, and access to sensitive data.</p>
+                </article>
+                <article>
+                  <h3>APIs</h3>
+                  <p>Check who can call your endpoints and what they can see or do.</p>
+                </article>
+                <article>
+                  <h3>Source code review</h3>
+                  <p>Trace security issues to the affected code and give engineers a concrete fix.</p>
+                </article>
+                <article>
+                  <h3>Retesting</h3>
+                  <p>Verify each fix and show which findings are resolved or still open.</p>
+                </article>
+              </div>
+              <dl className="service-outcome">
+                <dt>What you get</dt>
+                <dd>Prioritized findings, recommended fixes, and retest results when included.</dd>
+              </dl>
             </div>
           </div>
         </section>
@@ -78,7 +86,7 @@ export function App() {
       </main>
 
       <footer className="footer wrap">
-        <a className="text-link" href="./legal-notice.html">Legal notice</a>
+        <a className="text-link" href="./legal-notice.html">Legal Notice</a>
       </footer>
       <ContactDialog dialog={dialog} />
     </>
